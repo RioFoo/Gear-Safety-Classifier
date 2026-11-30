@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.zip
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+Evaluation_Viva_Guide.pdf
